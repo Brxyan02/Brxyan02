@@ -1,10 +1,6 @@
 <div align="center">
 
-![Banner](https://capsule-render.vercel.app/api?type=waving&height=180&color=0:1D4ED8,100:60A5FA&text=Brayan&fontColor=ffffff&fontSize=60&fontAlignY=38&animation=fadeIn&section=header)
-
-![Presentación](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2563EB&center=true&vCenter=true&width=640&height=40&lines=Desarrollador+de+software;IA+ag%C3%A9ntica+y+DevOps;Estudiante+de+Ingenier%C3%ADa+de+Sistemas+%C2%B7+UNSA;Me+gusta+resolver+problemas+con+tecnolog%C3%ADa)
-
-</div>
+<img src="https://raw.githubusercontent.com/Brxyan02/Brxyan02/main/banner.svg" alt="Brayan Carlos, desarrollador de software" width="100%">
 
 # Hola, soy Brayan 👋
 
@@ -18,33 +14,45 @@ La tecnología me gustó porque mis familiares y amigos siempre me pedían ayuda
 
 ## Cómo llegué hasta aquí
 
-- Estudié la teoría clásica del desarrollo: variables, bucles, programación orientada a objetos, algoritmos y metodologías ágiles, además de los cursos de la universidad.
-- Aprendí por mi cuenta con cursos en Coursera y YouTube: Java, JavaScript y otros lenguajes.
-- Me interesé por los datos con Power BI, Excel y SQL.
-- Conozco los conceptos de DevOps: balanceadores de carga, CI/CD y DevSecOps.
-- Mientras tanto desarrollé software real, y me gusta crear aplicaciones que conectan todo lo que sé.
+Estudié la teoría clásica del desarrollo: variables, bucles, programación orientada a objetos, algoritmos y metodologías ágiles, además de los cursos de la universidad.
+
+Aprendí por mi cuenta con cursos en Coursera y YouTube: Java, JavaScript y otros lenguajes.
+
+Me interesé por los datos con Power BI, Excel y SQL.
+
+Conozco los conceptos de DevOps: balanceadores de carga, CI/CD y DevSecOps.
+
+Mientras tanto desarrollé software real, y me gusta crear aplicaciones que conectan todo lo que sé.
 
 ## Qué hago hoy
 
-- **Desarrollo web, móvil y sistemas ERP** en proyectos reales de empresas y ONG de Arequipa.
-- **Phinix SAC (2026 – actualidad):** practicante de desarrollo de software. Levanto requerimientos con la empresa y trabajo en equipo con Scrum y entregas iterativas. He desarrollado un ERP interno para contratos, inventario y gestión de personal, una app móvil de control de trabajadores con vistas para clientes y administradores, y una aplicación de registro de llamadas. Hago pruebas y reviso la seguridad antes de salir a producción, con Git y CI/CD.
-- **ONG AndesSur:** diseñé y desarrollé su sitio web institucional, con un CMS propio, al estilo WordPress, para que puedan editar el contenido sin depender de un desarrollador.
-- **IA agéntica en mi día a día:** sigo las tecnologías de vanguardia y trabajo con agentes, MCP, skills y harness. Hoy no concibo desarrollar sin ellos, pero siempre con pruebas y revisión de seguridad.
+**Desarrollo web, móvil y sistemas ERP** en proyectos reales de empresas y ONG de Arequipa.
+
+**Phinix SAC (2026 – actualidad):** practicante de desarrollo de software. Levanto requerimientos con la empresa y trabajo en equipo con Scrum y entregas iterativas. He desarrollado un ERP interno para contratos, inventario y gestión de personal, una app móvil de control de trabajadores con vistas para clientes y administradores, y una aplicación de registro de llamadas. Hago pruebas y reviso la seguridad antes de salir a producción, con Git y CI/CD.
+
+**ONG AndesSur:** diseñé y desarrollé su sitio web institucional, con un CMS propio, al estilo WordPress, para que puedan editar el contenido sin depender de un desarrollador.
+
+**IA agéntica en mi día a día:** sigo las tecnologías de vanguardia y trabajo con agentes, MCP, skills y harness. Hoy no concibo desarrollar sin ellos, pero siempre con pruebas y revisión de seguridad.
 
 ## Proyectos
 
-- **[Baratazo](https://github.com/Brxyan02/POS)**: punto de venta para una tienda de electrónica. TypeScript, PostgreSQL y React, diseño guiado por el dominio, 133 pruebas automáticas, CI en cada cambio y despliegue en Render. [Ver demo](https://pos-hzue.onrender.com)
-- **[Lector Filósofo](https://github.com/Brxyan02/lector-filosofo)**: lectura de documentos PDF con voz natural. TypeScript y Node.
-- **[Gunbound numérico](https://github.com/Brxyan02/metodos-numericos-gunbound)**: juego de artillería por turnos sobre un motor físico 2D, con los métodos numéricos (splines, RK4, raíces) programados desde cero en Python.
+**[Baratazo](https://github.com/Brxyan02/POS)**: punto de venta para una tienda de electrónica. TypeScript, PostgreSQL y React, diseño guiado por el dominio, 133 pruebas automáticas, CI en cada cambio y despliegue en Render. [Ver demo](https://pos-hzue.onrender.com)
+
+**[Lector Filósofo](https://github.com/Brxyan02/lector-filosofo)**: lectura de documentos PDF con voz natural. TypeScript y Node.
+
+**[Gunbound numérico](https://github.com/Brxyan02/metodos-numericos-gunbound)**: juego de artillería por turnos sobre un motor físico 2D, con los métodos numéricos (splines, RK4, raíces) programados desde cero en Python.
 
 ## Hackatones
 
 Me gusta participar en hackatones y he estado en varias, de educación, finanzas, juegos y biología.
 
-- **Hackatón NASA:** sistema de monitoreo de la salud física y mental de astronautas, con un dashboard.
-- **IdeaHack (UNSA):** app para transportistas interprovinciales informales, orientada a resolver problemas financieros.
-- **Hack4Edu:** app gamificada que arma guías de estudio para apoyar a los docentes.
-- **GameJam (Universidad Católica San Pablo):** videojuego en equipo con temática de Arequipa y base de datos.
+**Hackatón NASA:** sistema de monitoreo de la salud física y mental de astronautas, con un dashboard.
+
+**IdeaHack (UNSA):** app para transportistas interprovinciales informales, orientada a resolver problemas financieros.
+
+**Hack4Edu:** app gamificada que arma guías de estudio para apoyar a los docentes.
+
+**GameJam (Universidad Católica San Pablo):** videojuego en equipo con temática de Arequipa y base de datos.
 
 ## Tecnologías
 
@@ -93,11 +101,16 @@ Me gusta participar en hackatones y he estado en varias, de educación, finanzas
 
 ## Formación y certificaciones
 
-- **Ingeniería de Sistemas**, UNSA (2024 – actualidad).
-- **Economía**, UNSA, con econometría, estadística aplicada y evaluación de proyectos.
-- AWS Academy Cloud Foundations · Claude Code (Anthropic) · Scrum Fundamentals Certified · IBM Databases and SQL for Data Science · Cisco C++ y Linux.
-- Idiomas: español nativo, inglés intermedio.
+**Ingeniería de Sistemas**, UNSA (2024 – actualidad).
+
+**Economía**, UNSA, con econometría, estadística aplicada y evaluación de proyectos.
+
+AWS Academy Cloud Foundations · Claude Code (Anthropic) · Scrum Fundamentals Certified · IBM Databases and SQL for Data Science · Cisco C++ y Linux.
+
+Idiomas: español nativo, inglés intermedio.
 
 ## Cómo trabajo
 
 Me gusta trabajar y no dejar las cosas a medias. También disfruto el trabajo en equipo. Especificación primero, pruebas antes del código y revisión de seguridad en cada cambio.
+
+</div>
