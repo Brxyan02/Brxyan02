@@ -1,3 +1,11 @@
+<div align="center">
+
+![Banner](https://capsule-render.vercel.app/api?type=waving&height=180&color=0:1D4ED8,100:60A5FA&text=Brayan&fontColor=ffffff&fontSize=60&fontAlignY=38&animation=fadeIn&section=header)
+
+![Presentación](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2563EB&center=true&vCenter=true&width=640&height=40&lines=Desarrollador+de+software;IA+ag%C3%A9ntica+y+DevOps;Estudiante+de+Ingenier%C3%ADa+de+Sistemas+%C2%B7+UNSA;Me+gusta+resolver+problemas+con+tecnolog%C3%ADa)
+
+</div>
+
 # Hola, soy Brayan 👋
 
 Soy desarrollador de software. Estudio Ingeniería de Sistemas en la UNSA (Arequipa, Perú) y terminé la carrera de Economía en la misma universidad.
