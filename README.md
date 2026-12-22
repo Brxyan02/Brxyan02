@@ -10,10 +10,24 @@ Soy desarrollador de software. Estudio Ingeniería de Sistemas en la UNSA (Arequ
 
 ## <img src="https://raw.githubusercontent.com/Brxyan02/Brxyan02/main/titulo-formacion-y-certificaciones.svg?v=1" alt="Formación y certificaciones">
 
-- **Ingeniería de Sistemas**, UNSA (2024 – actualidad).
-- **Economía**, UNSA, con econometría, estadística aplicada y evaluación de proyectos.
-- AWS Academy Cloud Foundations · Claude Code (Anthropic) · Scrum Fundamentals Certified · IBM Databases and SQL for Data Science · Cisco C++ y Linux.
-- Idiomas: español nativo, inglés intermedio.
+**Estudios**
+
+- **Ingeniería de Sistemas**, Universidad Nacional de San Agustín (UNSA), 2024 – actualidad. 3.er año (6.º ciclo): desarrollo de software, bases de datos y arquitectura de sistemas.
+- **Economía**, UNSA, 2021 – agosto 2026: econometría, estadística aplicada y evaluación de proyectos.
+- **Programa de Especialización en Finanzas Avanzadas**, Centro de Especialización Universitaria (CEU), 2024.
+
+**Certificaciones**
+
+- **Nube y sistemas:** AWS Academy Graduate, Cloud Foundations · Linux Unhatched (Cisco).
+- **Programación y datos:** Cisco C++ Essentials 1 y 2 y Advanced · IBM Databases and SQL for Data Science with Python · Data Analytics Essentials · Scrum Fundamentals Certified (SFC).
+- **Inteligencia artificial:** Claude Code (Anthropic) · Start Writing Prompts like a Pro (Google, Coursera).
+- **Excel:** Work Smarter with Microsoft Excel · Excel Básico e Intermedio (Fundación Romero).
+
+**Congresos y foros**
+
+- CIIS 2025, con Taller de IoT · Congreso Estudiantil IISE UNSA 2025 · Foro de Desarrollo Económico.
+
+**Idiomas:** español nativo, inglés intermedio.
 
 ## <img src="https://raw.githubusercontent.com/Brxyan02/Brxyan02/main/titulo-por-que-desarrollo.svg?v=1" alt="Por qué desarrollo">
 
