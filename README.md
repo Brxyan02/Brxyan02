@@ -107,6 +107,12 @@ Me gusta participar en hackatones y he estado en varias, de educación, finanzas
 
 Me gusta trabajar y no dejar las cosas a medias. También disfruto el trabajo en equipo. Especificación primero, pruebas antes del código y revisión de seguridad en cada cambio.
 
+## <img src="https://raw.githubusercontent.com/Brxyan02/Brxyan02/main/titulo-actividad.svg?v=1" alt="Actividad">
+
+<img src="https://raw.githubusercontent.com/Brxyan02/Brxyan02/output/estadisticas.svg" alt="Estadísticas públicas de GitHub: commits, pull requests, repositorios y lenguajes" width="100%">
+
+<img src="https://raw.githubusercontent.com/Brxyan02/Brxyan02/output/actividad.svg" alt="Contribuciones por semana durante el último año" width="100%">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Brxyan02/Brxyan02/output/serpiente-oscuro.svg">
   <img alt="Mis contribuciones de GitHub, recorridas por una serpiente" src="https://raw.githubusercontent.com/Brxyan02/Brxyan02/output/serpiente-claro.svg">
