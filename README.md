@@ -8,6 +8,13 @@
 
 Soy desarrollador de software. Estudio Ingeniería de Sistemas en la UNSA (Arequipa, Perú) y terminé la carrera de Economía en la misma universidad.
 
+## <img src="https://raw.githubusercontent.com/Brxyan02/Brxyan02/main/titulo-formacion-y-certificaciones.svg?v=1" alt="Formación y certificaciones">
+
+- **Ingeniería de Sistemas**, UNSA (2024 – actualidad).
+- **Economía**, UNSA, con econometría, estadística aplicada y evaluación de proyectos.
+- AWS Academy Cloud Foundations · Claude Code (Anthropic) · Scrum Fundamentals Certified · IBM Databases and SQL for Data Science · Cisco C++ y Linux.
+- Idiomas: español nativo, inglés intermedio.
+
 ## <img src="https://raw.githubusercontent.com/Brxyan02/Brxyan02/main/titulo-por-que-desarrollo.svg?v=1" alt="Por qué desarrollo">
 
 Me gusta el desarrollo porque con él puedo resolver problemas reales de las personas: que no tengan que escribir todo a mano, que un negocio sepa qué le conviene comprar y qué no gracias a una app, que se pueda estudiar una enfermedad mediante simulaciones, o ayudar con trámites con el Estado.
@@ -88,17 +95,6 @@ Me gusta participar en hackatones y he estado en varias, de educación, finanzas
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?logo=powerbi&logoColor=black&style=for-the-badge)
 ![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white&style=for-the-badge)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white&style=for-the-badge)
-
-## <img src="https://raw.githubusercontent.com/Brxyan02/Brxyan02/main/titulo-formacion-y-certificaciones.svg?v=1" alt="Formación y certificaciones">
-
-- **Ingeniería de Sistemas**, UNSA (2024 – actualidad).
-- **Economía**, UNSA, con econometría, estadística aplicada y evaluación de proyectos.
-- AWS Academy Cloud Foundations · Claude Code (Anthropic) · Scrum Fundamentals Certified · IBM Databases and SQL for Data Science · Cisco C++ y Linux.
-- Idiomas: español nativo, inglés intermedio.
-
-## <img src="https://raw.githubusercontent.com/Brxyan02/Brxyan02/main/titulo-como-trabajo.svg?v=1" alt="Cómo trabajo">
-
-Me gusta trabajar y no dejar las cosas a medias. También disfruto el trabajo en equipo. Especificación primero, pruebas antes del código y revisión de seguridad en cada cambio.
 
 ## <img src="https://raw.githubusercontent.com/Brxyan02/Brxyan02/main/titulo-actividad.svg?v=1" alt="Actividad">
 
