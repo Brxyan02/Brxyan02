@@ -1,0 +1,38 @@
+name: serpiente
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: true
+
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/serpiente-oscuro.svg?palette=github-dark&color_snake=#d9ffe8
+            dist/serpiente-claro.svg?palette=github-light&color_snake=#166534
+
+      - name: Publicar en la rama output
+        run: |
+          mkdir -p "$RUNNER_TEMP/salida"
+          cp dist/*.svg "$RUNNER_TEMP/salida/"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan output
+          git rm -rf --quiet .
+          cp "$RUNNER_TEMP"/salida/*.svg .
+          git add ./*.svg
+          git commit --quiet -m "chore: update contribution snake"
+          git push --force origin output
