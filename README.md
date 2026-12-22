@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Brxyan02/Brxyan02/main/banner.svg" alt="Brayan Carlos, desarrollador de software" width="100%">
+<img src="https://raw.githubusercontent.com/Brxyan02/Brxyan02/main/banner.svg?v=2" alt="Brayan Carlos, desarrollador de software" width="100%">
 
 # Hola, soy Brayan 👋
 
