@@ -24,6 +24,11 @@ jobs:
             dist/serpiente-oscuro.svg?palette=github-dark&color_snake=#d9ffe8
             dist/serpiente-claro.svg?palette=github-light&color_snake=#166534
 
+      - name: Generar tarjetas de estadísticas
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/generar_tarjetas.py
+
       - name: Publicar en la rama output
         run: |
           mkdir -p "$RUNNER_TEMP/salida"
