@@ -6,7 +6,7 @@ Soy desarrollador de software. Estudio Ingeniería de Sistemas en la UNSA (Arequ
 
 Me gusta el desarrollo porque con él puedo resolver problemas reales de las personas: que no tengan que escribir todo a mano, que un negocio sepa qué le conviene comprar y qué no gracias a una app, que se pueda estudiar una enfermedad mediante simulaciones, o ayudar con trámites con el Estado.
 
-Me gusta el software desde antes de la universidad: mis familiares y amigos me piden ayuda para configurar el celular, quitar la publicidad o migrar sus datos, y disfruto ver el mundo desde el lado tecnológico.
+La tecnología me gustó porque mis familiares y amigos siempre me pedían ayuda para configurar el celular, quitar la publicidad o migrar sus datos. Descubrí que me encanta ayudar con eso, y disfruto ver el mundo desde el lado tecnológico.
 
 ## Cómo llegué hasta aquí
 
@@ -19,6 +19,7 @@ Me gusta el software desde antes de la universidad: mis familiares y amigos me p
 ## Qué hago hoy
 
 - **Desarrollo web, móvil y sistemas ERP** en proyectos reales de empresas y ONG de Arequipa.
+- **Phinix SAC (2026 – actualidad):** practicante de desarrollo de software. Levanto requerimientos con la empresa y trabajo en equipo con Scrum y entregas iterativas. He desarrollado un ERP interno para contratos, inventario y gestión de personal, una app móvil de control de trabajadores con vistas para clientes y administradores, y una aplicación de registro de llamadas. Hago pruebas y reviso la seguridad antes de salir a producción, con Git y CI/CD.
 - **ONG AndesSur:** diseñé y desarrollé su sitio web institucional, con un CMS propio, al estilo WordPress, para que puedan editar el contenido sin depender de un desarrollador.
 - **IA agéntica en mi día a día:** sigo las tecnologías de vanguardia y trabajo con agentes, MCP, skills y harness. Hoy no concibo desarrollar sin ellos, pero siempre con pruebas y revisión de seguridad.
 
@@ -69,6 +70,7 @@ Me gusta participar en hackatones y he estado en varias, de educación, finanzas
 
 **IA agéntica** (agentes, MCP, skills, harness y orquestación)
 
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?logo=githubcopilot&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white)
 ![Codex](https://img.shields.io/badge/Codex-412991?logo=openai&logoColor=white)
 ![OpenCode](https://img.shields.io/badge/OpenCode-211E1E)
