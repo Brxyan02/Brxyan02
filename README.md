@@ -1,20 +1,16 @@
-<div align="center">
-
 <img src="https://raw.githubusercontent.com/Brxyan02/Brxyan02/main/banner.svg" alt="Brayan Carlos, desarrollador de software" width="100%">
 
 # Hola, soy Brayan 👋
 
-</div>
-
 Soy desarrollador de software. Estudio Ingeniería de Sistemas en la UNSA (Arequipa, Perú) y terminé la carrera de Economía en la misma universidad.
 
-<h2 align="center">Por qué desarrollo</h2>
+## Por qué desarrollo
 
 Me gusta el desarrollo porque con él puedo resolver problemas reales de las personas: que no tengan que escribir todo a mano, que un negocio sepa qué le conviene comprar y qué no gracias a una app, que se pueda estudiar una enfermedad mediante simulaciones, o ayudar con trámites con el Estado.
 
 La tecnología me gustó porque mis familiares y amigos siempre me pedían ayuda para configurar el celular, quitar la publicidad o migrar sus datos. Descubrí que me encanta ayudar con eso, y disfruto ver el mundo desde el lado tecnológico.
 
-<h2 align="center">Cómo llegué hasta aquí</h2>
+## Cómo llegué hasta aquí
 
 - Estudié la teoría clásica del desarrollo: variables, bucles, programación orientada a objetos, algoritmos y metodologías ágiles, además de los cursos de la universidad.
 - Aprendí por mi cuenta con cursos en Coursera y YouTube: Java, JavaScript y otros lenguajes.
@@ -22,20 +18,20 @@ La tecnología me gustó porque mis familiares y amigos siempre me pedían ayuda
 - Conozco los conceptos de DevOps: balanceadores de carga, CI/CD y DevSecOps.
 - Mientras tanto desarrollé software real, y me gusta crear aplicaciones que conectan todo lo que sé.
 
-<h2 align="center">Qué hago hoy</h2>
+## Qué hago hoy
 
 - **Desarrollo web, móvil y sistemas ERP** en proyectos reales de empresas y ONG de Arequipa.
 - **Phinix SAC (2026 – actualidad):** practicante de desarrollo de software. Levanto requerimientos con la empresa y trabajo en equipo con Scrum y entregas iterativas. He desarrollado un ERP interno para contratos, inventario y gestión de personal, una app móvil de control de trabajadores con vistas para clientes y administradores, y una aplicación de registro de llamadas. Hago pruebas y reviso la seguridad antes de salir a producción, con Git y CI/CD.
 - **ONG AndesSur:** diseñé y desarrollé su sitio web institucional, con un CMS propio, al estilo WordPress, para que puedan editar el contenido sin depender de un desarrollador.
 - **IA agéntica en mi día a día:** sigo las tecnologías de vanguardia y trabajo con agentes, MCP, skills y harness. Hoy no concibo desarrollar sin ellos, pero siempre con pruebas y revisión de seguridad.
 
-<h2 align="center">Proyectos</h2>
+## Proyectos
 
 - **[Baratazo](https://github.com/Brxyan02/POS)**: punto de venta para una tienda de electrónica. TypeScript, PostgreSQL y React, diseño guiado por el dominio, 133 pruebas automáticas, CI en cada cambio y despliegue en Render. [Ver demo](https://pos-hzue.onrender.com)
 - **[Lector Filósofo](https://github.com/Brxyan02/lector-filosofo)**: lectura de documentos PDF con voz natural. TypeScript y Node.
 - **[Gunbound numérico](https://github.com/Brxyan02/metodos-numericos-gunbound)**: juego de artillería por turnos sobre un motor físico 2D, con los métodos numéricos (splines, RK4, raíces) programados desde cero en Python.
 
-<h2 align="center">Hackatones</h2>
+## Hackatones
 
 Me gusta participar en hackatones y he estado en varias, de educación, finanzas, juegos y biología.
 
@@ -44,7 +40,7 @@ Me gusta participar en hackatones y he estado en varias, de educación, finanzas
 - **Hack4Edu:** app gamificada que arma guías de estudio para apoyar a los docentes.
 - **GameJam (Universidad Católica San Pablo):** videojuego en equipo con temática de Arequipa y base de datos.
 
-<h2 align="center">Tecnologías</h2>
+## Tecnologías
 
 **Lenguajes**
 
@@ -89,13 +85,13 @@ Me gusta participar en hackatones y he estado en varias, de educación, finanzas
 ![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
 
-<h2 align="center">Formación y certificaciones</h2>
+## Formación y certificaciones
 
 - **Ingeniería de Sistemas**, UNSA (2024 – actualidad).
 - **Economía**, UNSA, con econometría, estadística aplicada y evaluación de proyectos.
 - AWS Academy Cloud Foundations · Claude Code (Anthropic) · Scrum Fundamentals Certified · IBM Databases and SQL for Data Science · Cisco C++ y Linux.
 - Idiomas: español nativo, inglés intermedio.
 
-<h2 align="center">Cómo trabajo</h2>
+## Cómo trabajo
 
 Me gusta trabajar y no dejar las cosas a medias. También disfruto el trabajo en equipo. Especificación primero, pruebas antes del código y revisión de seguridad en cada cambio.
