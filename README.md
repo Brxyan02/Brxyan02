@@ -22,13 +22,6 @@ La tecnología me gustó porque mis familiares y amigos siempre me pedían ayuda
 - Conozco los conceptos de DevOps: balanceadores de carga, CI/CD y DevSecOps.
 - Mientras tanto desarrollé software real, y me gusta crear aplicaciones que conectan todo lo que sé.
 
-## <img src="https://raw.githubusercontent.com/Brxyan02/Brxyan02/main/titulo-ahora-mismo.svg?v=1" alt="Ahora mismo">
-
-- 🌱 **Aprendiendo:** DevOps a fondo (balanceadores de carga, DevSecOps) y orquestación de agentes de IA.
-- 🤝 **Abierto a prácticas y proyectos** en desarrollo de software e IA.
-- 💬 **Pregúntame sobre:** Scrum, bases de datos, agentes y MCP, y cómo montar un proyecto con pruebas y CI desde el inicio.
-- 📫 **Contacto:** por [LinkedIn](https://www.linkedin.com/in/brayan-carlos-auccacusi-conde).
-
 ## <img src="https://raw.githubusercontent.com/Brxyan02/Brxyan02/main/titulo-que-hago-hoy.svg?v=1" alt="Qué hago hoy">
 
 - **Desarrollo web, móvil y sistemas ERP** en proyectos reales de empresas y ONG de Arequipa.
