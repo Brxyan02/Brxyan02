@@ -2,9 +2,9 @@
 
 # Hola, soy Brayan 👋
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/brayan-carlos-auccacusi-conde)
-[![Demo Baratazo](https://img.shields.io/badge/Demo-Baratazo-22C55E)](https://pos-hzue.onrender.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Brxyan02-181717?logo=github&logoColor=white)](https://github.com/Brxyan02)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/brayan-carlos-auccacusi-conde)
+[![Demo Baratazo](https://img.shields.io/badge/Demo-Baratazo-22C55E?style=for-the-badge)](https://pos-hzue.onrender.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Brxyan02-181717?logo=github&logoColor=white&style=for-the-badge)](https://github.com/Brxyan02)
 
 Soy desarrollador de software. Estudio Ingeniería de Sistemas en la UNSA (Arequipa, Perú) y terminé la carrera de Economía en la misma universidad.
 
@@ -21,6 +21,13 @@ La tecnología me gustó porque mis familiares y amigos siempre me pedían ayuda
 - Me interesé por los datos con Power BI, Excel y SQL.
 - Conozco los conceptos de DevOps: balanceadores de carga, CI/CD y DevSecOps.
 - Mientras tanto desarrollé software real, y me gusta crear aplicaciones que conectan todo lo que sé.
+
+## <img src="https://raw.githubusercontent.com/Brxyan02/Brxyan02/main/titulo-ahora-mismo.svg?v=1" alt="Ahora mismo">
+
+- 🌱 **Aprendiendo:** DevOps a fondo (balanceadores de carga, DevSecOps) y orquestación de agentes de IA.
+- 🤝 **Abierto a prácticas y proyectos** en desarrollo de software e IA.
+- 💬 **Pregúntame sobre:** Scrum, bases de datos, agentes y MCP, y cómo montar un proyecto con pruebas y CI desde el inicio.
+- 📫 **Contacto:** por [LinkedIn](https://www.linkedin.com/in/brayan-carlos-auccacusi-conde).
 
 ## <img src="https://raw.githubusercontent.com/Brxyan02/Brxyan02/main/titulo-que-hago-hoy.svg?v=1" alt="Qué hago hoy">
 
@@ -48,46 +55,46 @@ Me gusta participar en hackatones y he estado en varias, de educación, finanzas
 
 **Lenguajes**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black&style=for-the-badge)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=for-the-badge)
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white&style=for-the-badge)
+![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white&style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white&style=for-the-badge)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white&style=for-the-badge)
 
 **Web y datos**
 
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?logo=nuxt&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?logo=springboot&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white&style=for-the-badge)
+![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white&style=for-the-badge)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB&style=for-the-badge)
+![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?logo=nuxt&logoColor=white&style=for-the-badge)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?logo=springboot&logoColor=white&style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=for-the-badge)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white&style=for-the-badge)
 
 **DevOps**
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=for-the-badge)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white&style=for-the-badge)
+![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white&style=for-the-badge)
 
 **IA agéntica** (agentes, MCP, skills, harness y orquestación)
 
-![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?logo=githubcopilot&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white)
-![Codex](https://img.shields.io/badge/Codex-412991?logo=openai&logoColor=white)
-![OpenCode](https://img.shields.io/badge/OpenCode-211E1E)
-![Antigravity](https://img.shields.io/badge/Antigravity-4285F4)
-![MCP](https://img.shields.io/badge/MCP-000000?logo=modelcontextprotocol&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?logo=githubcopilot&logoColor=white&style=for-the-badge)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white&style=for-the-badge)
+![Codex](https://img.shields.io/badge/Codex-412991?logo=openai&logoColor=white&style=for-the-badge)
+![OpenCode](https://img.shields.io/badge/OpenCode-211E1E?style=for-the-badge)
+![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-000000?logo=modelcontextprotocol&logoColor=white&style=for-the-badge)
 
 **Datos y análisis** (también estadística y econometría)
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?logo=powerbi&logoColor=black&style=for-the-badge)
+![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white&style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white&style=for-the-badge)
 
 ## <img src="https://raw.githubusercontent.com/Brxyan02/Brxyan02/main/titulo-formacion-y-certificaciones.svg?v=1" alt="Formación y certificaciones">
 
