@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Brayan Carlos, desarrollador de software">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060b18"/>
+      <stop offset="0.55" stop-color="#0b1b3f"/>
+      <stop offset="1" stop-color="#0e3a8a"/>
+    </linearGradient>
+    <linearGradient id="titulo" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#93c5fd"/>
+    </linearGradient>
+    <pattern id="rejilla" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#3b82f6" stroke-opacity="0.12" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="brillo" cx="0.8" cy="0.2" r="0.6">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .circuito { fill: none; stroke: #60a5fa; stroke-width: 2; stroke-linecap: round; stroke-dasharray: 14 240; animation: corre 6s linear infinite; filter: url(#glow); }
+    .c2 { animation-duration: 8s; animation-delay: -2s; stroke: #38bdf8; }
+    .c3 { animation-duration: 7s; animation-delay: -4s; }
+    .linea { fill: none; stroke: #3b82f6; stroke-opacity: .35; stroke-width: 1.5; }
+    .nodo { fill: #60a5fa; animation: pulso 3s ease-in-out infinite; filter: url(#glow); }
+    .n2 { animation-delay: -1s; } .n3 { animation-delay: -2s; }
+    .nombre { font: 700 64px 'Segoe UI', Helvetica, Arial, sans-serif; fill: url(#titulo); letter-spacing: 1px; }
+    .rol { font: 500 22px 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; fill: #93c5fd; opacity: 0; animation: ciclo 12s infinite; }
+    .r1 { animation-delay: 0s; } .r2 { animation-delay: 3s; } .r3 { animation-delay: 6s; } .r4 { animation-delay: 9s; }
+    .cursor { fill: #60a5fa; animation: parpadeo 1s steps(1) infinite; }
+    @keyframes corre { to { stroke-dashoffset: -254; } }
+    @keyframes pulso { 0%,100% { opacity: .35; } 50% { opacity: 1; } }
+    @keyframes ciclo { 0% { opacity: 0; } 4% { opacity: 1; } 22% { opacity: 1; } 26% { opacity: 0; } 100% { opacity: 0; } }
+    @keyframes parpadeo { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .circuito, .nodo, .cursor { animation: none; } .rol { animation: none; } .r1 { opacity: 1; } }
+  </style>
+  <rect width="1200" height="280" fill="url(#fondo)"/>
+  <rect width="1200" height="280" fill="url(#rejilla)"/>
+  <rect width="1200" height="280" fill="url(#brillo)"/>
+  <g>
+    <path class="linea" d="M0 220H180V170H320V120H470"/>
+    <path class="linea" d="M1200 60H1020V110H900V160H760"/>
+    <path class="linea" d="M1200 230H1080V200H940"/>
+    <path class="circuito" d="M0 220H180V170H320V120H470"/>
+    <path class="circuito c2" d="M1200 60H1020V110H900V160H760"/>
+    <path class="circuito c3" d="M1200 230H1080V200H940"/>
+    <circle class="nodo" cx="180" cy="220" r="4"/><circle class="nodo n2" cx="320" cy="170" r="4"/><circle class="nodo n3" cx="470" cy="120" r="4"/>
+    <circle class="nodo" cx="1020" cy="60" r="4"/><circle class="nodo n2" cx="900" cy="110" r="4"/><circle class="nodo n3" cx="760" cy="160" r="4"/>
+    <circle class="nodo n2" cx="1080" cy="230" r="4"/><circle class="nodo" cx="940" cy="200" r="4"/>
+  </g>
+  <text class="nombre" x="600" y="125" text-anchor="middle">Brayan Carlos</text>
+  <g text-anchor="middle">
+    <text class="rol r1" x="600" y="178">&gt; desarrollador_de_software</text>
+    <text class="rol r2" x="600" y="178">&gt; ia_agentica + devops</text>
+    <text class="rol r3" x="600" y="178">&gt; ingenieria_de_sistemas · UNSA</text>
+    <text class="rol r4" x="600" y="178">&gt; resolver_problemas(con_tecnologia)</text>
+  </g>
+</svg>
